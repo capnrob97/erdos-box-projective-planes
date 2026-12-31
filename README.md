@@ -10,6 +10,9 @@ projective planes, which are very regular patterns of points and lines.
 - **[Thin_blocks_proof.pdf](Thin_blocks_proof.pdf)**: the proofs in ordinary mathematics. Start here.
 - **[Thin_blocks_Lean_proof.pdf](Thin_blocks_Lean_proof.pdf)**: the same text with the Lean lemma and line numbers for each step, and all the Lean files.
 
+**New in version 1.0.2:** one sentence about earlier work in the two PDFs is corrected. It said that the set `2D` is an oval
+of the plane, which is false when `q` is a power of 2. A reference is added. No proof used that sentence, and no Lean file changed.
+
 **New in version 1.0.1:** the file `PlaneBox/SingerB2.lean` is gone. It was an unfinished draft that got into version 1.0 by
 mistake. It has errors, and no other file used it, so Lean never built it. The results and all other Lean files are the same.
 
