@@ -9,6 +9,11 @@ projective planes, which are very regular patterns of points and lines.
 
 - **[Thin_blocks_proof.pdf](Thin_blocks_proof.pdf)**: the proofs in ordinary mathematics. Start here.
 - **[Thin_blocks_Lean_proof.pdf](Thin_blocks_Lean_proof.pdf)**: the same text with the Lean lemma and line numbers for each step, and all the Lean files.
+- **The paper**, "Three disjoint projective planes and the box problem on thin blocks", is published as [hexagon:2612.12977](https://hexagonmath.org/2612.12977).
+- **The Lean proofs on prove2.me**: [PROVE2ME.md](PROVE2ME.md) has a link for each of the 43 theorems.
+
+**New in version 1.0.3:** the links to the paper and to prove2.me. The PDFs, the Lean files and the examples are the same as in
+version 1.0.2.
 
 **New in version 1.0.2:** one sentence about earlier work in the two PDFs is corrected. It said that the set `2D` is an oval
 of the plane, which is false when `q` is a power of 2. A reference is added. No proof used that sentence, and no Lean file changed.
